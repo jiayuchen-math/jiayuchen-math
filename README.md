@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:jiayuchen4@link.cuhk.edu.cn"><img src="https://img.shields.io/badge/Email-252A34?style=for-the-badge&amp;logo=gmail&amp;logoColor=E056A0" alt="Email"></a>
+  <a href="mailto:jiayuchen.math@gmail.com"><img src="https://img.shields.io/badge/Email-252A34?style=for-the-badge&amp;logo=gmail&amp;logoColor=E056A0" alt="Email"></a>
   <a href="https://github.com/jiayuchen-math"><img src="https://img.shields.io/badge/GitHub-252A34?style=for-the-badge&amp;logo=github&amp;logoColor=E056A0" alt="GitHub"></a>
   <a href="https://jiayuchen-math.github.io/"><img src="https://img.shields.io/badge/Website-252A34?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=E056A0" alt="Website"></a>
 </p>
@@ -19,6 +19,10 @@
 I'm an undergraduate at The Chinese University of Hong Kong, Shenzhen, interested in pure mathematics, especially **algebraic geometry** and its connections with **commutative algebra** and **arithmetic geometry**.
 
 I use GitHub to share my study notes and build a collection of mathematics resources. I'm also exploring **p-adic analysis**.
+
+- **Email:** [jiayuchen.math@gmail.com](mailto:jiayuchen.math@gmail.com)
+- **QQ:** 2737672821
+- **Discord:** `2bellatrix`
 
 ### 📝 Notes & projects
 
