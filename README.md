@@ -16,9 +16,9 @@
 
 ### 👤 whoami?
 
-I'm an undergraduate at The Chinese University of Hong Kong, Shenzhen, interested in pure mathematics, especially **algebraic geometry** and its connections with **commutative algebra** and **arithmetic geometry**.
+I am an undergraduate mathematics student at The Chinese University of Hong Kong, Shenzhen (2026- ).  I am interested in pure mathematics, particularly algebraic geometry and related fields.
 
-I use GitHub to share my study notes and build a collection of mathematics resources. I'm also exploring **p-adic analysis**.
+### 📬 Contact
 
 - **Email:** [jiayuchen.math@gmail.com](mailto:jiayuchen.math@gmail.com)
 - **QQ:** 2737672821
