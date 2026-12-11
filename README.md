@@ -32,11 +32,11 @@ I use GitHub to share my study notes and build a collection of mathematics resou
 ### 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,py,latex,git,linux,vscode,github&amp;theme=dark" alt="C++, Python, LaTeX, Git, Linux, VS Code, GitHub">
+  <img src="https://skillicons.dev/icons?i=py,js,html,latex,git,linux,vscode,neovim,github&amp;theme=dark" alt="Python, JavaScript, HTML, LaTeX, Git, Linux, VS Code, Neovim, GitHub">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/-Lean_4-252A34?style=flat-square&amp;logo=lean&amp;logoColor=E056A0" alt="Lean 4">
+  <img src="https://img.shields.io/badge/SQL-252A34?style=flat-square&amp;labelColor=252A34&amp;color=E056A0" alt="SQL">
   <img src="https://img.shields.io/badge/-LaTeX-252A34?style=flat-square&amp;logo=latex&amp;logoColor=E056A0" alt="LaTeX">
 </p>
 
