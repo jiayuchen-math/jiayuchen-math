@@ -101,9 +101,8 @@ I use GitHub to share my study notes and build a collection of mathematics resou
 
 <br>
 
-<!-- English subtitle wording cross-checked at https://letterboxd.com/crew_star_99/film/all-about-lily-chou-chou/ -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&amp;size=27&amp;duration=4200&amp;pause=6500&amp;color=B5D8C0&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=58&amp;lines=For%20me%2C%20only%20the%20Ether%20is%20proof%20that%20I'm%20alive." alt="For me, only the Ether is proof that I'm alive." width="850" height="58">
+<!-- Film text cross-checked at https://filmarks.com/movies/27143/reviews/73059323 -->
+<p align="center" lang="ja">
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+JP&amp;size=25&amp;duration=4200&amp;pause=6500&amp;color=B5D8C0&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=58&amp;lines=%E5%83%95%E3%81%AB%E3%81%A8%E3%81%A3%E3%81%A6%E3%80%81%E3%82%A8%E3%83%BC%E3%83%86%E3%83%AB%E3%81%A0%E3%81%91%E3%81%8C%E3%80%81%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%82%8B%E8%A8%BC%E3%80%82" alt="僕にとって、エーテルだけが、生きている証。" width="850" height="58">
 </p>
-<p align="center"><sub>对我而言，唯有以太能证明我还活着。</sub></p>
-<p align="center"><sub><i>— All About Lily Chou-Chou (2001)</i></sub></p>
+<p align="center" lang="ja"><sub><i>— リリイ・シュシュのすべて（2001）</i></sub></p>
