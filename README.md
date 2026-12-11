@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2800&amp;pause=1800&amp;color=E056A0&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=36&amp;lines=Pure+mathematics.;Schemes%2C+primes%2C+and+late-night+proofs.;Wish+you+were+here." alt="Pure mathematics. / Schemes, primes, and late-night proofs. / Wish you were here." width="700" height="36">
+  <img src="assets/interests.svg" alt="Pure Mathematics · Yu-Gi-Oh! · Shoegaze · Metal · Post-Punk · Manchester City · History — rotating fonts and colors" width="960" height="96">
 </p>
 
 <p align="center">
@@ -57,22 +57,40 @@ I use GitHub to share my study notes and build a collection of mathematics resou
 
 ### 🎧 Off the blackboard
 
+<p><img src="https://img.shields.io/badge/RECORD_SHELF-E056A0?style=flat-square&amp;labelColor=252A34" alt="Record shelf"></p>
+
 <table>
   <tr>
-    <td width="160" align="center">
-      <a href="https://www.pinkfloyd.com/albums/wish-you-were-here/"><img src="https://cdn-p.smehost.net/sites/32e920f5b07d4aeda92f44c5c1086bd6/wp-content/uploads/2025/09/Pink-Floyd_Wish-You-Were-Here.jpg" width="144" alt="Pink Floyd — Wish You Were Here album cover"></a>
+    <td align="center" width="260">
+      <a href="https://www.pinkfloyd.com/albums/wish-you-were-here/"><img src="https://cdn-p.smehost.net/sites/32e920f5b07d4aeda92f44c5c1086bd6/wp-content/uploads/2025/09/Pink-Floyd_Wish-You-Were-Here.jpg" width="170" height="170" alt="Pink Floyd — Wish You Were Here album cover"></a><br>
+      <b>Wish You Were Here</b><br><sub>Pink Floyd</sub>
     </td>
-    <td>
-      <img src="https://img.shields.io/badge/RECORD_SHELF-E056A0?style=flat-square&amp;labelColor=252A34" alt="Record shelf"><br><br>
-      <b>Wish You Were Here</b><br>
-      Pink Floyd · 1975<br><br>
-      <sub>Pink Floyd · Nirvana · Kino</sub><br><br>
-      <a href="https://www.pinkfloyd.com/albums/wish-you-were-here/">Explore the album ↗</a>
+    <td align="center" width="260">
+      <a href="https://www.nirvana.com/releases-archive/in-utero/"><img src="https://www.nirvana.com/wp-content/uploads/sites/2438/2023/10/InUtero-compressed.jpg" width="170" height="170" alt="Nirvana — In Utero album cover"></a><br>
+      <b>In Utero</b><br><sub>Nirvana</sub>
+    </td>
+    <td align="center" width="260">
+      <a href="https://kinogroup.bandcamp.com/album/--3"><img src="https://upload.wikimedia.org/wikipedia/en/a/ab/Zvezda_po_imeni_Solntse_%28Kino_album%29_cover_art.png" width="170" height="170" alt="Кино — Звезда по имени Солнце album cover"></a><br>
+      <b>Звезда по имени Солнце</b><br><sub>Кино</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="260">
+      <a href="https://music.apple.com/us/album/loveless/1556921230"><img src="https://upload.wikimedia.org/wikipedia/en/4/4b/My_Bloody_Valentine_-_Loveless.png" width="170" height="170" alt="My Bloody Valentine — Loveless album cover"></a><br>
+      <b>Loveless</b><br><sub>My Bloody Valentine</sub>
+    </td>
+    <td align="center" width="260">
+      <a href="https://www.metallica.com/releases/albums/ride-the-lightning-album.html"><img src="https://upload.wikimedia.org/wikipedia/en/f/f4/Ridetl.png" width="170" height="170" alt="Metallica — Ride the Lightning album cover"></a><br>
+      <b>Ride the Lightning</b><br><sub>Metallica</sub>
+    </td>
+    <td align="center" width="260">
+      <a href="https://www.queenonline.com/news/a-day-at-the-races-47-years-on"><img src="https://upload.wikimedia.org/wikipedia/en/3/31/A_Day_at_the_Races_%28Queen%29.jpg" width="170" height="170" alt="Queen — A Day at the Races album cover"></a><br>
+      <b>A Day at the Races</b><br><sub>Queen</sub>
     </td>
   </tr>
 </table>
 
-<sub>Album artwork: Hipgnosis &amp; George Hardie · Image via Pink Floyd's official website.</sub>
+<sub>A selection from my record wall. Click a sleeve to explore the album.<br>Cover images via the artists' official websites and Wikipedia; artwork belongs to the respective rights holders.</sub>
 
 ---
 
