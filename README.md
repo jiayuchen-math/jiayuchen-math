@@ -103,6 +103,6 @@ I use GitHub to share my study notes and build a collection of mathematics resou
 
 <!-- Film text cross-checked at https://filmarks.com/movies/27143/reviews/73059323 -->
 <p align="center" lang="ja">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+JP&amp;size=25&amp;duration=4200&amp;pause=6500&amp;color=B5D8C0&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=58&amp;lines=%E5%83%95%E3%81%AB%E3%81%A8%E3%81%A3%E3%81%A6%E3%80%81%E3%82%A8%E3%83%BC%E3%83%86%E3%83%AB%E3%81%A0%E3%81%91%E3%81%8C%E3%80%81%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%82%8B%E8%A8%BC%E3%80%82" alt="僕にとって、エーテルだけが、生きている証。" width="850" height="58">
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+JP&amp;size=25&amp;duration=4200&amp;pause=6500&amp;color=B5D8C0&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=58&amp;lines=%E5%83%95%E3%81%AB%E3%81%A8%E3%81%A3%E3%81%A6%E3%80%81%E3%82%A8%E3%83%BC%E3%83%86%E3%83%AB%E3%81%A0%E3%81%91%E3%81%8C%E3%80%81%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%82%8B%E8%A8%BC%E3%80%82" alt="僕にとって、エーテルだけが、生きている証。" width="850">
 </p>
 <p align="center" lang="ja"><sub><i>— リリイ・シュシュのすべて（2001）</i></sub></p>
