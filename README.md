@@ -98,3 +98,12 @@ I use GitHub to share my study notes and build a collection of mathematics resou
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=30&amp;duration=3000&amp;pause=4500&amp;color=E056A0&amp;center=true&amp;vCenter=true&amp;width=400&amp;lines=%F0%9D%93%AC%F0%9D%93%B1%F0%9D%93%B8%F0%9D%93%B8%F0%9D%93%BC%F0%9D%93%AE%20%F0%9D%93%B5%F0%9D%93%B2%F0%9D%93%AF%F0%9D%93%AE" alt="choose life" width="400">
 </p>
 <p align="center"><sub><i>— Trainspotting (1996)</i></sub></p>
+
+<br>
+
+<!-- English subtitle wording cross-checked at https://letterboxd.com/crew_star_99/film/all-about-lily-chou-chou/ -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&amp;size=27&amp;duration=4200&amp;pause=6500&amp;color=B5D8C0&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=58&amp;lines=For%20me%2C%20only%20the%20Ether%20is%20proof%20that%20I'm%20alive." alt="For me, only the Ether is proof that I'm alive." width="850" height="58">
+</p>
+<p align="center"><sub>对我而言，唯有以太能证明我还活着。</sub></p>
+<p align="center"><sub><i>— All About Lily Chou-Chou (2001)</i></sub></p>
