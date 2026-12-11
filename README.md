@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://jiayuchen-math.github.io/"><img src="assets/banner.svg" alt="Jiayu Chen / 陈嘉宇 — Mathematics after hours. A wireframe torus in black, grey and pink." width="960"></a>
+  <a href="https://jiayuchen-math.github.io/"><img src="assets/banner.gif" alt="Jiayu Chen — rotating projection of a Fermat quintic Calabi–Yau slice" width="960"></a>
 </p>
 
 <p align="center">
